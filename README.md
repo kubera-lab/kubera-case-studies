@@ -1,20 +1,32 @@
-# KUBERA — selected engineering case studies
+# KUBERA — live projects and engineering case studies
 
-Two concise, evidence-led accounts of AI-assisted product development and engineering assurance. Descriptions distinguish observed behaviour from planned work and do not disclose private source code, customer information or unlicensed datasets.
+AI-assisted solutions for property intelligence, industrial workflows, education and automation.
+
+## Open the live demonstrations
+
+| Project | What it does | Open |
+|---|---|---|
+| KUBERA GeoAI | Evidence-first property intelligence using public data | [GeoAI demo](https://kubera-geoai.pages.dev/) |
+| RIDGE Factory | Industrial workflow pilot | [RIDGE demo](https://ridgefactory.pages.dev/) |
+| KUBERA Claude Academy | AI learning and practical exercises | [Claude Academy](https://kubera-lab.github.io/kubera-claude-academy/) |
+| AI START | Introductory learning pathway within Claude Academy | [AI START](https://kubera-lab.github.io/kubera-claude-academy/ai-start/) |
+| KUBERA AI Academy | AI courses and hands-on learning | [AI Academy](https://kubera-ai-academy.pages.dev/) |
+
+All five links returned HTTP 200 on 28 December 2026. This verifies availability, not exhaustive functional testing or production readiness.
+
+## Engineering evidence
 
 | Case study | Engineering focus | Evidence |
 |---|---|---|
 | [KUBERA GeoAI](geoai.md) | Property intelligence, public-data quality, user-facing evidence and safeguards | Public demonstration and bounded internal acceptance checks |
 | [KUBERA Agent OS](agent-os.md) | Tool orchestration, permission boundaries, test evidence and human review | Internal assurance of a private project; a separate public automation demonstration |
 
+- [KUBERA Claude Academy repository](https://github.com/kubera-lab/kubera-claude-academy)
+- [KUBERA AI Academy repository](https://github.com/kubera-lab/kubera-ai-academy)
+- [KUBERA Automations](https://github.com/kubera-lab/kubera-automations) — n8n workflow with dated execution evidence; a local engineering demonstration, not a public hosted automation service.
+
 **My role:** product ownership, defining requirements and acceptance criteria, prioritising risks and coordinating AI-assisted implementation and review. These case studies do not claim that I wrote every line independently.
 
-## Selected public original projects
-
-- [KUBERA Claude Academy](https://github.com/kubera-lab/kubera-claude-academy) — [live GitHub Pages](https://kubera-lab.github.io/kubera-claude-academy/ai-start/).
-- [KUBERA AI Academy](https://github.com/kubera-lab/kubera-ai-academy) — [live demonstration](https://kubera-ai-academy.pages.dev/).
-- [KUBERA Automations](https://github.com/kubera-lab/kubera-automations) — n8n workflow and dated independent execution evidence.
-
-Public links and stated checks are dated. No claim of general production readiness, commercial customer adoption or cost savings is made.
+Descriptions distinguish observed behaviour from planned work and do not disclose private source code, customer information or unlicensed datasets. No claim of general production readiness, commercial customer adoption or cost savings is made.
 
 Last updated: 28 December 2026.
