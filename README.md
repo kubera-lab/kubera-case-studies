@@ -2,6 +2,10 @@
 
 AI-assisted solutions for property intelligence, industrial workflows, education and automation.
 
+![KUBERA GeoAI live demo: map of completed sales in Mitcham with sources](docs/screenshots/geoai-map.png)
+
+*Screenshot of the public demo on 28 December 2026. Sales data: HM Land Registry Price Paid Data (OGL v3.0). Map: Â© OpenStreetMap contributors.*
+
 ## Open the live demonstrations
 
 | Project | What it does | Open |
